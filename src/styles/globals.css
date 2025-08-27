@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.logoTwitch {
+    background-image: url(../public/img/twitch.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.imgPerfil{
+    background-image: url(../public/img/imgperfil.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.imgCateg{
+  background-image: url(../public/img/mine.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+aside{
+    /* Estilização da scrollbar */
+::-webkit-scrollbar {
+    width: 8px; /* Largura da scrollbar */
+    background-color: transparent; /* Cor de fundo da scrollbar */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: transparent; /* Cor do "polegar" da scrollbar */
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: transparent; /* Cor da trilha da scrollbar */
+  }
+  
+}
+
+.bgLeft{
+  background-image: url(../public/img/bgLeftCarousel.jpg);
+}
+
+.bgRight{
+  background-image: url(../public/img/bgRightCarousel.jpg);
+}
+
+.bgCards{
+  background-color: #154283;
+}
+
+.imgCard{
+  background-image: url(../public/img/bgCard.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.giftIcon{
+  background-image: url(../public/img/giftIcon.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
